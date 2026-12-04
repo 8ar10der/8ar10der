@@ -1,39 +1,47 @@
-<h1 align="center">Hi 👋, I'm Yuehao Sui</h1>
-<h3 align="center">A Cloud Infrastructure Developer for Ericsson AB in Stockholm</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=8ar10der&label=Profile%20views&color=ea76da&style=flat" alt="8ar10der" /> </p>
+# Yuehao Sui
 
-- 🔭 I’m currently working on **Cloud Infrastructure, Automation**
+**Cloud Infrastructure Developer @ Ericsson** · Stockholm, Sweden
 
-- 🌱 I’m currently learning **Rust, Ansible, OpenStack**
+Building and automating cloud infrastructure, with a soft spot for Linux and a good cocktail.
 
-- 📝 I regularly write articles on [http://amao.run](http://amao.run)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yuehao--sui-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/yuehao-sui/)
+[![Blog](https://img.shields.io/badge/Blog-dev.amao.run-222?style=flat&logo=rss)](https://dev.amao.run/)
+[![Email](https://img.shields.io/badge/Email-8ar10der%40amao.run-8A2BE2?style=flat&logo=maildotru&logoColor=white)](mailto:8ar10der@amao.run)
 
-- 💬 Ask me about **Linux experience**
+</div>
 
-- 📫 How to reach me **8ar10der@amao.run**
+---
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/yuehao-sui/](https://www.linkedin.com/in/yuehao-sui/)
+## A little about me
 
-- ⚡ Fun fact **I am a home bartender**
+I work on **cloud infrastructure and automation** at Ericsson in Stockholm. I enjoy making systems dependable, repeatable, and easier to operate.
 
-### Blogs posts
+- **Working on:** cloud infrastructure and automation
+- **Learning:** Rust, Ansible, and OpenStack
+- **Ask me about:** Linux
+- **Off the keyboard:** home bartender 🍸
+
+## Tools I use and explore
+
+![Linux](https://img.shields.io/badge/Linux-333?style=flat&logo=linux&logoColor=FCC624)
+![Bash](https://img.shields.io/badge/Bash-333?style=flat&logo=gnubash&logoColor=4EAA25)
+![Docker](https://img.shields.io/badge/Docker-333?style=flat&logo=docker&logoColor=2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-333?style=flat&logo=kubernetes&logoColor=326CE5)
+![Grafana](https://img.shields.io/badge/Grafana-333?style=flat&logo=grafana&logoColor=F46800)
+![Python](https://img.shields.io/badge/Python-333?style=flat&logo=python&logoColor=3776AB)
+![Rust](https://img.shields.io/badge/Rust-333?style=flat&logo=rust&logoColor=DEA584)
+![Ansible](https://img.shields.io/badge/Ansible-333?style=flat&logo=ansible&logoColor=EE0000)
+![OpenStack](https://img.shields.io/badge/OpenStack-333?style=flat&logo=openstack&logoColor=ED1944)
+
+## Recent writing
+
 <!-- BLOG-POST-LIST:START -->
-- [Creat multi Jenkins containers in Linux based on systemd-nspawn](https://dev.amao.run/en/posts/systemd-nspwan/)
-- [WHOIAM](https://dev.amao.run/en/about/)
+- [Create Multiple Jenkins Containers on Linux with systemd-nspawn](https://dev.amao.run/en/posts/systemd-nspwan/)
+- [About me](https://dev.amao.run/en/about/)
 <!-- BLOG-POST-LIST:END -->
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/yuehao-sui" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yuehao-sui" height="30" width="40" /></a>
-<a href="/https://dev.amao.run/zh/index.xml" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="https://dev.amao.run/zh/index.xml" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="hexo.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/hexoio/hexoio-icon.svg" alt="hexo" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=8ar10der&show_icons=true&theme=onedark&locale=en&layout=compact" alt="8ar10der" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=8ar10der&show_icons=true&theme=onedark&locale=en" alt="8ar10der" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=8ar10der&theme=dark" alt="8ar10der" /></p>
+[LinkedIn](https://www.linkedin.com/in/yuehao-sui/) · [Blog](https://dev.amao.run/) · [Email](mailto:8ar10der@amao.run)
